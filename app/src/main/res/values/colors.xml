@@ -1,0 +1,5 @@
+<resources>
+    <color name="brand">#0B6E4F</color>
+    <!-- Same as the app background, so launching doesn't flash. -->
+    <color name="window">#F3F6F3</color>
+</resources>
